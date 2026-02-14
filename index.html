@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Advanced Image Gallery</h1>
+
+<div class="filters">
+  <button onclick="filterImages('all')">All</button>
+  <button onclick="filterImages('nature')">Nature</button>
+  <button onclick="filterImages('city')">City</button>
+  <button onclick="filterImages('animals')">Animals</button>
+</div>
+
+<div class="gallery">
+  <!-- Nature -->
+  <img src="https://picsum.photos/id/1015/400/300" class="nature" onclick="openLightbox(0)">
+  <img src="https://picsum.photos/id/1016/400/300" class="nature" onclick="openLightbox(1)">
+  <img src="https://picsum.photos/id/1020/400/300" class="nature" onclick="openLightbox(2)">
+  <img src="https://picsum.photos/id/1039/400/300" class="nature" onclick="openLightbox(3)">
+
+  <!-- City -->
+  <img src="https://picsum.photos/id/1011/400/300" class="city" onclick="openLightbox(4)">
+  <img src="https://picsum.photos/id/1012/400/300" class="city" onclick="openLightbox(5)">
+  <img src="https://picsum.photos/id/1031/400/300" class="city" onclick="openLightbox(6)">
+  <img src="https://picsum.photos/id/1043/400/300" class="city" onclick="openLightbox(7)">
+
+  <!-- Animals -->
+  <img src="https://picsum.photos/id/1024/400/300" class="animals" onclick="openLightbox(8)">
+  <img src="https://picsum.photos/id/1025/400/300" class="animals" onclick="openLightbox(9)">
+  <img src="https://picsum.photos/id/1062/400/300" class="animals" onclick="openLightbox(10)">
+  <img src="https://picsum.photos/id/1074/400/300" class="animals" onclick="openLightbox(11)">
+</div>
+
+<div id="lightbox">
+  <span class="close" onclick="closeLightbox()">×</span>
+  <img id="lightbox-img">
+  <button onclick="prev()">❮</button>
+  <button onclick="next()">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
